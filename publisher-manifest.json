@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "19e2a5f6bcfe0a6a08cd51d3",
+  "owner": "jmujsmm",
+  "repo": "page-e07c3aa9d10487284573b7a6",
+  "title": "喵梯",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e07c3aa9d10487284573b7a6",
+      "a": "喵梯",
+      "b": "2027官方最新地址导航",
+      "entity": "喵梯",
+      "brand": "喵梯",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6a6364e40ab69250e181f2ebf0b7d1288bb3975e4cc0e30237968975e6b39c92",
+      "content": {
+        "primary_entity": "喵梯",
+        "keyword1": "喵梯",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "客户端选择与套餐规格匹配后再安装配置。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "根据月流量和设备数量挑选合用的套餐。",
+          "AI_CLOSING_TITLE": "找到适合自己的订阅",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档订阅，月流量从 100GB 到 1000GB，同时在线设备从 3 台到 20 台，按年付费可节省约两个月费用。旗舰版带 IPLC 专线游戏加速与全节点原生流媒体解锁，团队版含 VIP 专属高带宽节点与企业定制路由选择，适合小团队多人共享。",
+          "AI_FEATURES_INTRO": "从流量需求、设备数量和订阅时长三个角度衡量。",
+          "AI_FEATURES_TITLE": "订阅前先看清这三点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合单人轻量使用，旗舰版 300GB 能覆盖日常追剧与游戏加速。",
+          "AI_FEATURE_TEXT_2": "基础版允许 3 台设备，旗舰版放开到 5 台，团队版支持 20 台设备同时在线。",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供按年付方案，年付价格分别相当于月付的十个月费用。",
+          "AI_FEATURE_TITLE_1": "按流量选档位",
+          "AI_FEATURE_TITLE_2": "按设备数量匹配",
+          "AI_FEATURE_TITLE_3": "按周期算成本",
+          "AI_GUIDE_INTRO": "先确认流量和设备数，再按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "喵梯为跨境访问提供多档海外加速订阅，按流量和设备数量区分基础版、旗舰版与团队版，覆盖单人使用到二十台设备共享的场景，并支持按年付费降低月度支出。",
+          "AI_HERO_SUBTITLE": "多档订阅适配不同设备规模",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖轻量到团队共享",
+          "AI_HIGHLIGHT_2": "年付约为十个月月付费用",
+          "AI_HIGHLIGHT_3": "按设备数量灵活选择档位",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "先根据每月流量和同时在线设备数确定适配档位，再查看该档位对应的节点与带宽说明。",
+          "AI_STEP_TEXT_2": "确认所用设备数量不超过套餐上限，并按客户端文档说明准备订阅导入所需信息。",
+          "AI_STEP_TEXT_3": "依照所用客户端自带的导入流程添加订阅，完成后按需切换节点即可开始使用。",
+          "AI_STEP_TITLE_1": "选定档位",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "导入并启用订阅",
+          "AI_VISUAL_TITLE": "喵梯订阅加速",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版适合单人或少量设备日常浏览，旗舰版流量更多并带 IPLC 专线，适合流媒体与游戏，团队版支持 20 台设备，适合小团队共享。",
+          "AI_FAQ_ANSWER_2": "可在手机、电脑和路由器上使用，同时在线设备数由套餐决定：基础版 3 台、旗舰版 5 台、团队版 20 台。",
+          "AI_FAQ_ANSWER_3": "按年付相比月付更划算，例如基础版年付 150 元、旗舰版年付 350 元、团队版年付 850 元，相当于节省约两个月费用。",
+          "AI_FAQ_ANSWER_4": "可以。每个客户端有不同的订阅导入方式，按对应文档操作即可，同一订阅可在套餐允许的设备数内使用。",
+          "AI_FAQ_ANSWER_5": "基础版提供普通线路节点池，旗舰版与团队版提供更优的专线或高带宽节点，可根据使用场景选择。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_2": "喵梯可以在哪些设备上使用？",
+          "AI_FAQ_QUESTION_3": "按年付会比按月付更划算吗？",
+          "AI_FAQ_QUESTION_4": "订阅可以同时导入多个客户端吗？",
+          "AI_FAQ_QUESTION_5": "不同套餐的线路质量有区别吗？",
+          "AI_FAQ_TITLE": "常见疑问"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "liulingba.cn",
+    "host": "liulingba.cn"
+  },
+  "file_hashes": {
+    "index.html": "c6cd7def1d9b2ee3557f9f14720747363742ea316e44152f743caaec6ade0e24",
+    "sitemap.xml": "e4db5c68f4c711ac27fbf90a6925e6aab06d49fce4e755938800a6f2cb294602",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c7baba13bdc0100919db8ec966f3e5365aaaa79535cc09522e164838c5293065",
+    "robots.txt": "27dde211dda6b8f95fe2c171ac67b1afe23957f62f284ffb6a20d04553c1bf3e",
+    "3170bdea4fc536d3613df61795444897.txt": "63416e97f5fe638da16c71fb1e37b4035ecf84e0626d1508ec62279c81df0815"
+  },
+  "revision": "a76c3622476b6fc75c3096b27d51264e88774d31b728d9c929725b442c1bf667"
+}
